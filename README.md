@@ -15,7 +15,7 @@
 - **可验证分析**：Claim 表 + 占位符 + 写入前校验，限制 LLM 编造数字。
 - **本地优先**：数据保存在本机；LLM 通过本机 Ollama 调用，不默认上传。
 
-![分析页](docs/images/analysis.png)
+![分析页](docs/images/analysis_current.png)
 
 ## 环境
 
