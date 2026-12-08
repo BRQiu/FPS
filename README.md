@@ -17,6 +17,13 @@
 
 ![分析页](docs/images/analysis_dark.png)
 
+## 文档
+
+- [视图规范与联动](docs/VIEWS.md)：每个视图的编码、数据、交互、联动与解释边界
+- [分析指标与边界](docs/ANALYSIS.md)：指标定义、来源、局限
+- [数据格式](docs/DATA.md)：Session / Shots / Candidates / Samples / Corridors
+- [架构](docs/ARCHITECTURE.md)：运行时、数据流、Claim 分析
+
 ## 环境
 
 - Unity **2022.3.62f1c1 LTS**
