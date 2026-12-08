@@ -1,0 +1,56 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Unity IDE files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local player data / analysis inputs
+data/
+Analysis/**/NewRecords/
+analysis/records/
+Analysis/**/*.xlsx
+Analysis/**/*.csv
+Analysis/**/*.json
+analysis/**/*.xlsx
+analysis/**/*.csv
+analysis/**/*.json
+captures/
+bag/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Keep lockfiles and package manifests
+!Packages/packages-lock.json
+!**/package.json
